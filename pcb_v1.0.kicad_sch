@@ -1,0 +1,266 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "65377acd-84f9-4260-a892-72998836e7c8")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 133.35 94.615)
+		(size 48.895 27.305)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "358f0d8a-8a5b-4f5c-8dd4-63c50d384807")
+		(property "Sheetname" "power_regulation"
+			(at 133.35 93.9034 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_regulation.kicad_sch"
+			(at 133.35 122.5046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_v1.0"
+				(path "/65377acd-84f9-4260-a892-72998836e7c8"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 196.85 48.895)
+		(size 52.705 29.845)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "59cd7e6b-d595-406a-bcc6-5fb14fafe00c")
+		(property "Sheetname" "stm32"
+			(at 196.85 48.1834 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "stm32.kicad_sch"
+			(at 196.85 79.3246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_v1.0"
+				(path "/65377acd-84f9-4260-a892-72998836e7c8"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 68.58 93.345)
+		(size 38.735 24.765)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8c0317a8-1750-4519-bef1-500f4f5a609e")
+		(property "Sheetname" "FSR_array_MUX"
+			(at 68.58 92.6334 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FSR_array_MUX.kicad_sch"
+			(at 68.58 118.6946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_v1.0"
+				(path "/65377acd-84f9-4260-a892-72998836e7c8"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 196.85 96.52)
+		(size 57.15 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "99f2ed72-4c5e-456e-b728-b733dd56d088")
+		(property "Sheetname" "STLink"
+			(at 196.85 95.8084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "STLink.kicad_sch"
+			(at 196.85 126.3146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_v1.0"
+				(path "/65377acd-84f9-4260-a892-72998836e7c8"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 123.19 48.26)
+		(size 48.26 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a2488bbc-7eab-426d-bfe5-38749d043438")
+		(property "Sheetname" "IMU"
+			(at 123.19 47.5484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "IMU.kicad_sch"
+			(at 123.19 80.5946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_v1.0"
+				(path "/65377acd-84f9-4260-a892-72998836e7c8"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 57.785 45.085)
+		(size 32.385 18.415)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "b8681e5b-6ee5-40d1-99d1-d3c6a7785f57")
+		(property "Sheetname" "battery_management"
+			(at 57.785 44.3734 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "battery_management.kicad_sch"
+			(at 57.785 64.0846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb_v1.0"
+				(path "/65377acd-84f9-4260-a892-72998836e7c8"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "STM32WB1MMC")(type "KiCad")(uri "C:/Users/lando/Desktop/UMICH/SENIOR/sem1/eecs473/project/ul_STM32WB1MMCH6/KiCADv6/2026-10-08_15-02-25.kicad_sym")(options "")(descr ""))
+  (lib (name "CD74HC4067M96")(type "KiCad")(uri "C:/Users/lando/Desktop/UMICH/SENIOR/sem1/eecs473/project/CD74HC4067M96/KiCADv6/2026-10-15_15-37-33.kicad_sym")(options "")(descr ""))
+)

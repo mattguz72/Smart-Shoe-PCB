@@ -1,0 +1,7 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "STM32WB1MMC_Footprints")(type "KiCad")(uri "C:/Users/lando/Desktop/UMICH/SENIOR/sem1/eecs473/project/ul_STM32WB1MMCH6/KiCADv6/footprints.pretty")(options "")(descr ""))
+  (lib (name "CD74HC4067M96_Footprint")(type "KiCad")(uri "C:/Users/lando/Desktop/UMICH/SENIOR/sem1/eecs473/project/CD74HC4067M96/KiCADv6/footprints.pretty")(options "")(descr ""))
+  (lib (name "mag_connect")(type "KiCad")(uri "${KIPRJMOD}/mag_connect.pretty")(options "")(descr ""))
+  (lib (name "fsr_connect")(type "KiCad")(uri "${KIPRJMOD}/fsr_connect.pretty")(options "")(descr ""))
+)
