@@ -1,7 +1,9 @@
 (fp_lib_table
   (version 7)
-  (lib (name "STM32WB1MMC_Footprints")(type "KiCad")(uri "C:/Users/lando/Desktop/UMICH/SENIOR/sem1/eecs473/project/ul_STM32WB1MMCH6/KiCADv6/footprints.pretty")(options "")(descr ""))
-  (lib (name "CD74HC4067M96_Footprint")(type "KiCad")(uri "C:/Users/lando/Desktop/UMICH/SENIOR/sem1/eecs473/project/CD74HC4067M96/KiCADv6/footprints.pretty")(options "")(descr ""))
-  (lib (name "mag_connect")(type "KiCad")(uri "${KIPRJMOD}/mag_connect.pretty")(options "")(descr ""))
-  (lib (name "fsr_connect")(type "KiCad")(uri "${KIPRJMOD}/fsr_connect.pretty")(options "")(descr ""))
+  (lib (name "STM32WB1MMC")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Footprints/STM32WB1MMCH6.pretty")(options "")(descr ""))
+  (lib (name "CD74HC4067M96")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Footprints/CD74HC4067M96.pretty")(options "")(descr ""))
+  (lib (name "mag_connect")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Footprints/mag_connect.pretty")(options "")(descr ""))
+  (lib (name "fsr_connect")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Footprints/fsr_connect.pretty")(options "")(descr ""))
+  (lib (name "ESDALC6V1W5")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Footprints/ESDALC6V1W5.pretty")(options "")(descr ""))
+  (lib (name "TPS7A0230PDBVR")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Footprints/TPS7A0230PDBVR.pretty")(options "")(descr ""))
 )

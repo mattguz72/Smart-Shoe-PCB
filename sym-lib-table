@@ -1,5 +1,7 @@
 (sym_lib_table
   (version 7)
-  (lib (name "STM32WB1MMC")(type "KiCad")(uri "C:/Users/lando/Desktop/UMICH/SENIOR/sem1/eecs473/project/ul_STM32WB1MMCH6/KiCADv6/2026-10-08_15-02-25.kicad_sym")(options "")(descr ""))
-  (lib (name "CD74HC4067M96")(type "KiCad")(uri "C:/Users/lando/Desktop/UMICH/SENIOR/sem1/eecs473/project/CD74HC4067M96/KiCADv6/2026-10-15_15-37-33.kicad_sym")(options "")(descr ""))
+  (lib (name "STM32WB1MMC")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/STM32WB1MMCH6.kicad_sym")(options "")(descr ""))
+  (lib (name "CD74HC4067M96")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/CD74HC4067M96.kicad_sym")(options "")(descr ""))
+  (lib (name "ESDALC61V1W5")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/ESDALC61V1W5.kicad_sym")(options "")(descr ""))
+  (lib (name "TPS7A0230PDBVR")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/TPS7A0230PDBVR.kicad_sym")(options "")(descr ""))
 )

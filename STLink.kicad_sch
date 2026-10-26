@@ -1293,7 +1293,7 @@
 		)
 		(uuid "f88d4bcd-f933-47df-ad1e-258a5ddb9d37")
 	)
-	(label "SWDIO"
+	(label "SWCLK"
 		(at 104.14 130.81 0)
 		(effects
 			(font
@@ -1301,7 +1301,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "2879ab99-97b6-4e3b-a8e4-bd4ac54f2436")
+		(uuid "03e135e1-c239-43ad-9406-81200da9f788")
 	)
 	(label "SWCLK"
 		(at 123.19 95.25 0)
@@ -1323,7 +1323,7 @@
 		)
 		(uuid "66a16f0e-2b6c-446c-8bfb-70aa361c4a26")
 	)
-	(label "SWCLK"
+	(label "SWDIO"
 		(at 104.14 135.89 0)
 		(effects
 			(font
@@ -1331,7 +1331,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "fc195caa-ff93-45e4-bcda-1b1c648ad669")
+		(uuid "dfc2daeb-6c51-4e5b-8a1c-9383a1e9805d")
 	)
 	(global_label "LDO_3V_OUT"
 		(shape input)
