@@ -3138,7 +3138,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2307dce6-c307-4942-bd97-dc6bffd8fa9a")
-		(property "Reference" "R502"
+		(property "Reference" "R509"
 			(at 43.18 88.8999 0)
 			(effects
 				(font
@@ -3192,7 +3192,7 @@
 		(instances
 			(project "pcb_v1.0"
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
-					(reference "R502")
+					(reference "R509")
 					(unit 1)
 				)
 			)
@@ -3278,7 +3278,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "26590f55-e22f-481f-9ec2-61f6b931743c")
-		(property "Reference" "R510"
+		(property "Reference" "R508"
 			(at 129.54 63.4999 0)
 			(effects
 				(font
@@ -3332,7 +3332,7 @@
 		(instances
 			(project "pcb_v1.0"
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
-					(reference "R510")
+					(reference "R508")
 					(unit 1)
 				)
 			)
@@ -3615,7 +3615,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "506d7ed8-b85c-4266-bdd4-2c67867c7b61")
-		(property "Reference" "R509"
+		(property "Reference" "R503"
 			(at 101.6 38.0999 0)
 			(effects
 				(font
@@ -3669,7 +3669,7 @@
 		(instances
 			(project "pcb_v1.0"
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
-					(reference "R509")
+					(reference "R503")
 					(unit 1)
 				)
 			)
@@ -3685,7 +3685,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b47377f-df6f-4c2a-803b-cbd856aab433")
-		(property "Reference" "R505"
+		(property "Reference" "R510"
 			(at 72.39 88.8999 0)
 			(effects
 				(font
@@ -3739,7 +3739,7 @@
 		(instances
 			(project "pcb_v1.0"
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
-					(reference "R505")
+					(reference "R510")
 					(unit 1)
 				)
 			)
@@ -4093,7 +4093,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c193a71-41e7-46c3-8f8f-cb9dd4fe5e9d")
-		(property "Reference" "R506"
+		(property "Reference" "R502"
 			(at 73.66 38.0999 0)
 			(effects
 				(font
@@ -4147,7 +4147,7 @@
 		(instances
 			(project "pcb_v1.0"
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
-					(reference "R506")
+					(reference "R502")
 					(unit 1)
 				)
 			)
@@ -4163,7 +4163,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d085d3a-533d-4be4-8646-06eee60a87d9")
-		(property "Reference" "J502"
+		(property "Reference" "J503"
 			(at 97.79 27.9399 90)
 			(effects
 				(font
@@ -4217,7 +4217,7 @@
 		(instances
 			(project "pcb_v1.0"
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
-					(reference "J502")
+					(reference "J503")
 					(unit 1)
 				)
 			)
@@ -4233,7 +4233,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "76cc8f6b-577d-499c-bcd6-a404bdc184e2")
-		(property "Reference" "J503"
+		(property "Reference" "J501"
 			(at 40.64 27.9399 90)
 			(effects
 				(font
@@ -4287,7 +4287,7 @@
 		(instances
 			(project ""
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
-					(reference "J503")
+					(reference "J501")
 					(unit 1)
 				)
 			)
@@ -4373,7 +4373,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c55fb12-0c33-48fd-a1c7-8951c34254c8")
-		(property "Reference" "R508"
+		(property "Reference" "R511"
 			(at 100.33 88.8999 0)
 			(effects
 				(font
@@ -4427,7 +4427,7 @@
 		(instances
 			(project "pcb_v1.0"
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
-					(reference "R508")
+					(reference "R511")
 					(unit 1)
 				)
 			)
@@ -4583,7 +4583,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84cdf070-25c9-40c9-8981-6cc5b8b8c4f0")
-		(property "Reference" "R501"
+		(property "Reference" "R505"
 			(at 43.18 63.4999 0)
 			(effects
 				(font
@@ -4637,7 +4637,7 @@
 		(instances
 			(project "pcb_v1.0"
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
-					(reference "R501")
+					(reference "R505")
 					(unit 1)
 				)
 			)
@@ -4925,7 +4925,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6812359-f363-454f-b8b0-ee475b1b1ddf")
-		(property "Reference" "R504"
+		(property "Reference" "R506"
 			(at 72.39 63.4999 0)
 			(effects
 				(font
@@ -4979,7 +4979,7 @@
 		(instances
 			(project "pcb_v1.0"
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
-					(reference "R504")
+					(reference "R506")
 					(unit 1)
 				)
 			)
@@ -5464,7 +5464,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e477ebc7-2b24-4e91-be03-c8702962810b")
-		(property "Reference" "J501"
+		(property "Reference" "J502"
 			(at 69.85 27.9399 90)
 			(effects
 				(font
@@ -5518,7 +5518,7 @@
 		(instances
 			(project "pcb_v1.0"
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
-					(reference "J501")
+					(reference "J502")
 					(unit 1)
 				)
 			)
@@ -5534,7 +5534,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eabb49aa-6ffd-405a-837b-f2330a9f19a7")
-		(property "Reference" "R511"
+		(property "Reference" "R504"
 			(at 130.81 38.0999 0)
 			(effects
 				(font
@@ -5588,7 +5588,7 @@
 		(instances
 			(project "pcb_v1.0"
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
-					(reference "R511")
+					(reference "R504")
 					(unit 1)
 				)
 			)
@@ -5604,7 +5604,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f90720ea-7d3e-46a5-be47-807ed45d0ab9")
-		(property "Reference" "R503"
+		(property "Reference" "R501"
 			(at 44.45 38.0999 0)
 			(effects
 				(font
@@ -5658,7 +5658,7 @@
 		(instances
 			(project "pcb_v1.0"
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
-					(reference "R503")
+					(reference "R501")
 					(unit 1)
 				)
 			)
