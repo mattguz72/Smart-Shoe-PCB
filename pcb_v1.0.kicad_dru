@@ -1,0 +1,4 @@
+(version 1)
+(rule "MCU fine-pitch pad clearance"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U201') && B.memberOfFootprint('U201')")
+	(constraint clearance (min 0.15mm)))
