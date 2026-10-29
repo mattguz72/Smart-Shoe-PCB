@@ -1429,7 +1429,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9aaea288-38cb-4437-bac7-27ebfc92bead")
 		(property "Reference" "#PWR0603"
 			(at 147.32 96.52 0)
@@ -1441,7 +1440,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 147.32 95.25 0)
+			(at 150.622 92.456 0)
 			(effects
 				(font
 					(size 1.27 1.27)
