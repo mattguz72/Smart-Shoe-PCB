@@ -1708,16 +1708,6 @@
 		)
 		(uuid "f761f1ff-d4f2-4a88-bafd-e0bee0496e94")
 	)
-	(label "LED_ANODE_5V"
-		(at 123.19 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8f6a8df4-8d93-4578-b5cb-c531db0c1c5c")
-	)
 	(label "LED_CATHODE_STAT"
 		(at 97.79 119.38 0)
 		(effects

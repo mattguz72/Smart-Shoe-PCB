@@ -1,0 +1,107 @@
+(footprint "Adafruit_5358_Magnetic_4Pin_RA"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 3.45 -5.7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ef64174f-3e01-4fbc-82d0-937f188ca656")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Adafruit_5358_Magnetic_4Pin_RA"
+		(at 3.45 -4.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f9801c44-6d5d-41b8-8244-a62524cf7090")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3792eadd-88b6-4c6e-b39f-f622b7235f44")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "09c6a839-e5a8-42a5-a950-308880c60da6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_text user "${REFERENCE}"
+		(at 3.45 -2.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6f932f0e-7d80-4ee0-8990-d9a61c3afeb3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers yes)
+		(roundrect_rratio 0.15)
+		(uuid "95d5ed5c-f4c6-4f85-9871-d007fe15f67d")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 0)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers yes)
+		(uuid "e20727e5-e303-4435-9b72-5379a2559fc1")
+	)
+	(pad "3" thru_hole circle
+		(at 5 0)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers yes)
+		(uuid "5603b0d4-0b00-48b8-b862-5f273d36be3a")
+	)
+	(pad "4" thru_hole circle
+		(at 7.5 0)
+		(size 1.8 1.8)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers yes)
+		(uuid "1d9c7f7a-9a99-4c1d-afe8-af8ec142cd21")
+	)
+	(embedded_fonts no)
+)

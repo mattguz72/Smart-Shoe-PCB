@@ -3,23 +3,12 @@
 	(generator "pcbnew")
 	(generator_version "9.0")
 	(layer "F.Cu")
+	(descr "MG04254FRA1S1N magnetic right-angle receiver; 2.50mm pitch; front faces -Y. Flange must overhang board. Simplified custom STEP; verify physical part and polarity.")
+	(tags "Adafruit 5358 magnetic right angle THT 4 pin")
 	(property "Reference" "REF**"
-		(at 3.45 -5.7 0)
-		(unlocked yes)
+		(at 3.75 2.4 0)
 		(layer "F.SilkS")
-		(uuid "ef64174f-3e01-4fbc-82d0-937f188ca656")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-		)
-	)
-	(property "Value" "Adafruit_5358_Magnetic_4Pin_RA"
-		(at 3.45 -4.2 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "f9801c44-6d5d-41b8-8244-a62524cf7090")
+		(uuid "f912fe06-5451-4ab5-957c-06b049a38fe3")
 		(effects
 			(font
 				(size 1 1)
@@ -27,12 +16,22 @@
 			)
 		)
 	)
-	(property "Datasheet" ""
+	(property "Value" "Adafruit_5358_Magnetic_4Pin_RA"
+		(at 3.75 -7.4 0)
+		(layer "F.Fab")
+		(uuid "541c3a1a-bb4d-4ff3-9c0d-1a284f96a45c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/5358/C17000-001_datasheet_MG04254F-RA-1S1N.pdf"
 		(at 0 0 0)
-		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3792eadd-88b6-4c6e-b39f-f622b7235f44")
+		(uuid "dfffd45b-dee5-4e34-b41e-df0df9222cb6")
 		(effects
 			(font
 				(size 1 1)
@@ -42,27 +41,331 @@
 	)
 	(property "Description" ""
 		(at 0 0 0)
-		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "09c6a839-e5a8-42a5-a950-308880c60da6")
+		(uuid "8437d8c4-51b8-4668-9175-88554ebd29c4")
 		(effects
 			(font
-				(size 1 1)
+				(size 1.27 1.27)
 				(thickness 0.15)
 			)
 		)
 	)
-	(attr smd)
-	(fp_text user "${REFERENCE}"
-		(at 3.45 -2.7 0)
-		(unlocked yes)
+	(attr through_hole)
+	(fp_line
+		(start -5.87 -2.8)
+		(end -5.87 -1.38)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "de33eb6f-d65c-4c7a-8b7a-0aa1de933c81")
+	)
+	(fp_line
+		(start -5.87 -1.38)
+		(end 13.37 -1.38)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3bab7788-c166-48f4-8b67-9a552e6571fe")
+	)
+	(fp_line
+		(start 13.37 -1.38)
+		(end 13.37 -2.8)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f7468f9a-0e13-43ff-89a6-ee4976380f36")
+	)
+	(fp_poly
+		(pts
+			(xy -1.25 0) (xy -1.9 -0.35) (xy -1.9 0.35)
+		)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "b4e1761f-0cad-4acf-9993-6c95b0ba522a")
+	)
+	(fp_line
+		(start -7 -4.25)
+		(end 14.5 -4.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "6af02de1-f125-4849-a73e-8cfa0ff90311")
+	)
+	(fp_line
+		(start 3.75 -6.5)
+		(end 3.4 -6.15)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "399c5e29-b249-4bed-ba9d-286bf50f496f")
+	)
+	(fp_line
+		(start 3.75 -6.5)
+		(end 4.1 -6.15)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "dc6e35ad-dfd1-4c6f-b947-de08820f9269")
+	)
+	(fp_line
+		(start 3.75 -5.7)
+		(end 3.75 -6.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "eb773d2d-1e92-4265-9553-c2faaf43f17b")
+	)
+	(fp_line
+		(start -7.15 -5.7)
+		(end -7.15 -4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "0c53be05-36fe-4763-a1ce-3c894e53acc6")
+	)
+	(fp_line
+		(start -7.15 -4)
+		(end -6 -4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "71c9cf4e-20b2-499b-8618-c3b9112c2b55")
+	)
+	(fp_line
+		(start -6 -4)
+		(end -6 -1.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "0095711a-2d0c-4daf-a605-0d5573e79a75")
+	)
+	(fp_line
+		(start -6 -1.2)
+		(end -2.2 -1.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "304ff2ad-9edf-4cb9-8e40-47e556d22892")
+	)
+	(fp_line
+		(start -2.2 -1.2)
+		(end -2.2 1.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "be520754-cfe2-49bd-ade2-0879bf11cb42")
+	)
+	(fp_line
+		(start -2.2 1.15)
+		(end 8.8 1.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "d58a9b4b-c349-441a-b872-9d53e73b53fb")
+	)
+	(fp_line
+		(start 8.8 -1.05)
+		(end 13.65 -1.05)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "37f51326-d171-4184-83c0-ecc5eede6d10")
+	)
+	(fp_line
+		(start 8.8 1.15)
+		(end 8.8 -1.05)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "fd467ac6-999b-465b-85e8-885ba484bcee")
+	)
+	(fp_line
+		(start 13.65 -4)
+		(end 14.75 -4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "8fd9a6a2-80dc-42cb-9dbc-97f203fc07fd")
+	)
+	(fp_line
+		(start 13.65 -1.05)
+		(end 13.65 -4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "6a50d6bd-35e1-4f97-b867-852b2e2d2d5a")
+	)
+	(fp_line
+		(start 14.75 -5.7)
+		(end -7.15 -5.7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "bd0539d5-3350-4b27-988f-9cc6b7dd53db")
+	)
+	(fp_line
+		(start 14.75 -4)
+		(end 14.75 -5.7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "9c016931-a0ec-48be-829b-0e968a585330")
+	)
+	(fp_line
+		(start -0.45 -1.5)
+		(end 0 -1.95)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
 		(layer "F.Fab")
-		(uuid "6f932f0e-7d80-4ee0-8990-d9a61c3afeb3")
+		(uuid "db34ecac-2a78-406e-a7c1-5328569a72e3")
+	)
+	(fp_line
+		(start 0 -1.95)
+		(end 0.45 -1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "4ea97250-961e-452b-8c5e-194ec93c4ebb")
+	)
+	(fp_line
+		(start 0 0)
+		(end 0 -1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "38b5e5c5-c3eb-4a1b-b31a-12f8eb6cf1f6")
+	)
+	(fp_line
+		(start 2.5 0)
+		(end 2.5 -1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "04d79faa-914e-45d4-ab2c-d37e620cf6e7")
+	)
+	(fp_line
+		(start 5 0)
+		(end 5 -1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "764a13f2-5991-43ba-8417-111a22c33abf")
+	)
+	(fp_line
+		(start 7.5 0)
+		(end 7.5 -1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "dfd88cb3-f067-4bd8-85ae-8b29e4faa36f")
+	)
+	(fp_rect
+		(start -6.75 -5.5)
+		(end 14.25 -4.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5401c8fd-fcd2-4eec-951b-bd185409622b")
+	)
+	(fp_rect
+		(start -5.75 -4.5)
+		(end 13.25 -1.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "dde9e64f-f430-491c-a7aa-583664993484")
+	)
+	(fp_text user "MATING FACE / OUTWARD"
+		(at 3.75 -10 0)
+		(layer "Dwgs.User")
+		(uuid "14f386f9-7f59-4dd2-b12c-6e0269fbaba5")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "SUGGESTED PCB EDGE - flange beyond edge"
+		(at 3.75 -8.8 0)
+		(layer "Dwgs.User")
+		(uuid "9abf2346-34e6-4e20-b00d-8f1a07d18414")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 3.75 -3.1 0)
+		(layer "F.Fab")
+		(uuid "43c08520-1daf-4fa6-8847-ab9517df3d10")
 		(effects
 			(font
 				(size 1 1)
-				(thickness 0.15)
+				(thickness 0.12)
 			)
 		)
 	)
@@ -71,37 +374,44 @@
 		(size 1.8 1.8)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers yes)
-		(keep_end_layers yes)
+		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "95d5ed5c-f4c6-4f85-9871-d007fe15f67d")
+		(uuid "ca560ce4-253a-47c3-9951-4a12a9283ec8")
 	)
 	(pad "2" thru_hole circle
 		(at 2.5 0)
 		(size 1.8 1.8)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers yes)
-		(keep_end_layers yes)
-		(uuid "e20727e5-e303-4435-9b72-5379a2559fc1")
+		(remove_unused_layers no)
+		(uuid "33e19e4b-3c2f-41f5-acec-88c9e6ffdc8e")
 	)
 	(pad "3" thru_hole circle
 		(at 5 0)
 		(size 1.8 1.8)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers yes)
-		(keep_end_layers yes)
-		(uuid "5603b0d4-0b00-48b8-b862-5f273d36be3a")
+		(remove_unused_layers no)
+		(uuid "eb6c426f-65ea-4700-8847-d5ffe637915e")
 	)
 	(pad "4" thru_hole circle
 		(at 7.5 0)
 		(size 1.8 1.8)
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
-		(remove_unused_layers yes)
-		(keep_end_layers yes)
-		(uuid "1d9c7f7a-9a99-4c1d-afe8-af8ec142cd21")
+		(remove_unused_layers no)
+		(uuid "939332d7-43a9-481c-a376-914386df067c")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/Adafruit_5358_Magnetic_4Pin_RA.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

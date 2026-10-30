@@ -1147,6 +1147,12 @@
 		(uuid "7df9e12d-9e9a-4c4d-8087-6c95c3df49eb")
 	)
 	(junction
+		(at 209.55 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81c5bf48-ee26-4766-83d7-fd9de2405d9d")
+	)
+	(junction
 		(at 123.19 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1533,6 +1539,16 @@
 			(type default)
 		)
 		(uuid "6b6093e1-1e1a-41b9-bf00-642b4ee7a6b1")
+	)
+	(wire
+		(pts
+			(xy 209.55 67.31) (xy 212.09 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "732cf411-b3ba-45bb-8c28-9bb317a62360")
 	)
 	(wire
 		(pts
@@ -2265,7 +2281,7 @@
 		(uuid "4a05e769-c469-4114-9710-cb49e658482b")
 	)
 	(label "BAT_SENSE_MUX"
-		(at 209.55 67.31 0)
+		(at 212.09 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4644,6 +4660,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 209.55 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a4eaca3-6a1e-4686-ab00-ba40c46caff8")
+		(property "Reference" "C502"
+			(at 213.36 69.8499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 213.36 72.3899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 210.5152 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 209.55 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 209.55 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cf081ed2-5a8c-4552-954c-b47353a5829e")
+		)
+		(pin "2"
+			(uuid "70d8295b-0046-48f2-aac8-2da98da9f473")
+		)
+		(instances
+			(project "pcb_v1.0"
+				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
+					(reference "C502")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 63.5 54.61 90)
 		(unit 1)
@@ -5116,6 +5202,71 @@
 			(project ""
 				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
 					(reference "U501")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 209.55 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c53c6383-960a-4f38-9fe6-724546f2a506")
+		(property "Reference" "#PWR0516"
+			(at 209.55 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 213.614 76.708 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 209.55 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "712c668a-5804-4b3c-9b6b-3ce2fd47343a")
+		)
+		(instances
+			(project "pcb_v1.0"
+				(path "/65377acd-84f9-4260-a892-72998836e7c8/8c0317a8-1750-4519-bef1-500f4f5a609e"
+					(reference "#PWR0516")
 					(unit 1)
 				)
 			)

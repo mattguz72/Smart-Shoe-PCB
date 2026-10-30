@@ -851,7 +851,7 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "U"
+			(property "Reference" "U401"
 				(at 20.32 10.16 0)
 				(effects
 					(font
@@ -867,7 +867,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SOT23_DBV_TEX"
+			(property "Footprint" "TPS7A0230PDBVR:SOT23_DBV_TEX"
 				(at 0 0 0)
 				(effects
 					(font
@@ -989,7 +989,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin power_in line
 					(at 0 -2.54 0)
 					(length 7.62)
 					(name "GND"
@@ -1007,7 +1007,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin power_out line
 					(at 40.64 0 180)
 					(length 7.62)
 					(name "OUT"
