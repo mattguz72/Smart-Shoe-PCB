@@ -498,6 +498,7 @@
 		(property "Reference" "J507"
 			(at 1.7 1.65 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "9b1be6e9-278b-4251-94b5-a7f08abe3d78")
 			(effects
 				(font
@@ -1188,8 +1189,9 @@
 		(descr "Soldered wire connection with feed through strain relief, for 2 times 0.1 mm² wires, basic insulation, conductor diameter 0.4mm, outer diameter 1mm, size source Multi-Contact FLEXI-E 0.10 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
 		(tags "connector wire 0.1sqmm strain-relief")
 		(property "Reference" "J511"
-			(at 1.6 1.75 270)
+			(at 1.6 1.75 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "04c6db35-f951-498e-b7f1-9422e8519d4f")
 			(effects
 				(font
@@ -1238,26 +1240,6 @@
 		(sheetname "/FSR_array_MUX/")
 		(sheetfile "FSR_array_MUX.kicad_sch")
 		(attr exclude_from_pos_files)
-		(fp_line
-			(start -0.15 0.85)
-			(end -0.15 3.05)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "c92b719a-fed8-40fc-8723-028c5d7aca86")
-		)
-		(fp_line
-			(start 3.55 0.75)
-			(end 3.55 2.95)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "705fe12d-e19b-4327-8955-11f9264c988d")
-		)
 		(fp_rect
 			(start -0.25 2.45)
 			(end 1.65 4.6)
@@ -1882,6 +1864,7 @@
 		(property "Reference" "J510"
 			(at 1.7 1.65 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "efa14bad-45be-4e79-a4ca-b0cd2490fef2")
 			(effects
 				(font
@@ -1930,26 +1913,6 @@
 		(sheetname "/FSR_array_MUX/")
 		(sheetfile "FSR_array_MUX.kicad_sch")
 		(attr exclude_from_pos_files)
-		(fp_line
-			(start -0.15 0.85)
-			(end -0.15 3.05)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "559be0ba-0b24-41bf-8aba-8f20acbec7d2")
-		)
-		(fp_line
-			(start 3.55 0.75)
-			(end 3.55 2.95)
-			(stroke
-				(width 0.1)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "c181834e-6a23-4316-ae62-f128d635086e")
-		)
 		(fp_rect
 			(start -0.25 2.45)
 			(end 1.65 4.6)
@@ -2145,9 +2108,10 @@
 		(at 197.35 70.35 90)
 		(tags "TPS7A0230PDBVR ")
 		(property "Reference" "U401"
-			(at -2.65 2.65 0)
+			(at -2.55 2.95 0)
 			(unlocked yes)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "738ccfc8-1e11-4694-b2d4-519ef644c0e7")
 			(effects
 				(font
@@ -2599,7 +2563,7 @@
 			(uuid "3a64d272-d628-4828-a737-237d7e249573")
 		)
 		(fp_text user "*"
-			(at -1.0033 -1.651 90)
+			(at -1.05 -1.85 90)
 			(layer "F.SilkS")
 			(uuid "24351af3-11fc-4287-9dde-7609ea233f72")
 			(effects
@@ -2610,7 +2574,7 @@
 			)
 		)
 		(fp_text user "*"
-			(at -1.0033 -1.651 90)
+			(at -1.05 -1.85 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "5d3a4dc0-76c1-4eae-8609-33422d98294b")
@@ -3672,6 +3636,7 @@
 		(property "Reference" "J503"
 			(at 1.7 1.85 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "091ea87b-0e48-425e-a044-ef3e764eaab0")
 			(effects
 				(font
@@ -4365,6 +4330,7 @@
 		(property "Reference" "J508"
 			(at 1.7 1.75 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "7a32d8b8-6dc2-4b82-aee0-3f9d768b8616")
 			(effects
 				(font
@@ -4631,6 +4597,7 @@
 		(property "Reference" "J501"
 			(at 1.7 1.85 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "d5973013-3108-48f3-bded-7ea12ab87cbc")
 			(effects
 				(font
@@ -5181,6 +5148,7 @@
 		(property "Reference" "J601"
 			(at -5.694713 2.141826 180)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5a3ef968-d759-470e-a542-a36239bb5a71")
 			(effects
 				(font
@@ -6098,7 +6066,7 @@
 		(at 210.8 65.75 90)
 		(descr "Fuse SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "fuse")
-		(property "Reference" "FUSE"
+		(property "Reference" "F301"
 			(at 2.55 0.4 180)
 			(layer "F.SilkS")
 			(uuid "e3c98691-a5ab-4d4c-8268-d418a3b053ec")
@@ -6745,6 +6713,7 @@
 		(property "Reference" "J502"
 			(at 1.7 1.85 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "5b047c10-db2f-4942-9887-9cce65dd2d33")
 			(effects
 				(font
@@ -7150,9 +7119,10 @@
 		(at 215.525 62.625)
 		(descr "Soldered wire connection, for 2 times 0.1 mm² wires, basic insulation, conductor diameter 0.4mm, outer diameter 1mm, size source Multi-Contact FLEXI-E 0.10 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
 		(tags "connector wire 0.1sqmm")
-		(property "Reference" "LED"
+		(property "Reference" "J201"
 			(at 0.975 1.575 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "dd10d8f0-eacc-442f-a784-f2e7f616bc79")
 			(effects
 				(font
@@ -7432,6 +7402,7 @@
 		(property "Reference" "J509"
 			(at 1.7 1.65 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f453bd62-b4e4-4f08-b848-0d5347465184")
 			(effects
 				(font
@@ -8504,6 +8475,7 @@
 		(property "Reference" "J504"
 			(at 1.7 1.85 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "52a9e159-34f0-4c62-9317-868a7f4fe173")
 			(effects
 				(font
@@ -8767,9 +8739,10 @@
 		(at 193.6125 60.1)
 		(descr "Soldered wire connection, for 3 times 0.1 mm² wires, basic insulation, conductor diameter 0.4mm, outer diameter 1mm, size source Multi-Contact FLEXI-E 0.10 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
 		(tags "connector wire 0.1sqmm")
-		(property "Reference" "PWR_SW"
+		(property "Reference" "SW401"
 			(at 3.4875 -1.8 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "68446651-ae1d-4cf2-8d1b-39a7481266d7")
 			(effects
 				(font
@@ -8928,7 +8901,8 @@
 			(at 6.6 -3.9375 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "513afb08-3073-4ea1-b673-ba647eeab781")
+			(hide yes)
+			(uuid "a5a81bed-b3e3-46b0-b698-02cfbf50c728")
 			(effects
 				(font
 					(size 1 1)
@@ -8940,7 +8914,7 @@
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "7ab0e708-0f0e-4653-a390-63a3c3db4d75")
+			(uuid "101b0864-e4c2-4794-b4dc-838fab19981e")
 			(effects
 				(font
 					(size 1 1)
@@ -8952,7 +8926,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a68ab467-5b40-4a71-a7a5-d2fa76a0bed3")
+			(uuid "ae8b2db2-0f09-4c23-8a51-34da248db8a2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8964,7 +8938,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2dca9509-c0b9-4f84-85f6-ab66fa17fe05")
+			(uuid "d21d8177-a5dc-4ab8-adaa-4ffebf8a24f4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9983,6 +9957,7 @@
 		(property "Reference" "U701"
 			(at -0.0175 4.1325 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "d879118c-75ee-4fc3-b3f5-21f8f88f4d5e")
 			(effects
 				(font
@@ -10362,9 +10337,10 @@
 		(at 204.8 58.4)
 		(descr "MG04254FRA1S1N magnetic right-angle receiver; 2.50mm pitch; front faces -Y. Flange must overhang board. Simplified custom STEP; verify physical part and polarity.")
 		(tags "Adafruit 5358 magnetic right angle THT 4 pin")
-		(property "Reference" "MAG_CHG"
+		(property "Reference" "J303"
 			(at 7.1 1.7 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "66250ea3-5c3b-477e-a503-2b91aa1d8038")
 			(effects
 				(font
@@ -10413,36 +10389,6 @@
 		(sheetname "/battery_management/")
 		(sheetfile "battery_management.kicad_sch")
 		(attr through_hole)
-		(fp_line
-			(start -5.87 -2.8)
-			(end -5.87 -1.38)
-			(stroke
-				(width 0.12)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "7ae76c2a-8fa9-42ca-8b1d-6fd036c46760")
-		)
-		(fp_line
-			(start -5.87 -1.38)
-			(end 13.37 -1.38)
-			(stroke
-				(width 0.12)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "d841ba23-5c26-4cf5-a624-913fbc568b6a")
-		)
-		(fp_line
-			(start 13.37 -1.38)
-			(end 13.37 -2.8)
-			(stroke
-				(width 0.12)
-				(type default)
-			)
-			(layer "F.SilkS")
-			(uuid "b8b9c00a-b7c9-4d4f-a6e1-9b013a4162a8")
-		)
 		(fp_poly
 			(pts
 				(xy -1.25 0) (xy -1.9 -0.35) (xy -1.9 0.35)
@@ -10796,9 +10742,10 @@
 		(at 219.8 58.4)
 		(descr "Soldered wire connection, for 2 times 0.1 mm² wires, basic insulation, conductor diameter 0.4mm, outer diameter 1mm, size source Multi-Contact FLEXI-E 0.10 (https://www.staubli.com/content/dam/ecs/catalogs-brochures/TM/CAB-Main-11014119-en.pdf#page=9), bend radius 3 times outer diameter, generated with kicad-footprint-generator")
 		(tags "connector wire 0.1sqmm")
-		(property "Reference" "CHG_IND"
+		(property "Reference" "J302"
 			(at 1.3 1.6 180)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "46fd0afb-5b71-4fc0-add6-34ee6fdceba0")
 			(effects
 				(font
@@ -10936,6 +10883,7 @@
 		(property "Reference" "U301"
 			(at -4.15 1.05 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "baf53543-c385-48a6-9dff-9c38bcef872c")
 			(effects
 				(font
@@ -11485,6 +11433,7 @@
 		(property "Reference" "J505"
 			(at 1.7 1.75 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "809dc9bd-a1b3-4998-a6d2-1ea4b1dae3b5")
 			(effects
 				(font
@@ -12318,6 +12267,7 @@
 		(property "Reference" "J506"
 			(at 1.7 1.75 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "b91aeaad-582f-4dcb-a85c-da7a64ce2730")
 			(effects
 				(font
@@ -13123,9 +13073,10 @@
 		(at 217.7288 72.785 180)
 		(tags "CD74HC4067M96 ")
 		(property "Reference" "U501"
-			(at -2.7712 8.585 0)
+			(at 3.2288 -8.515 0)
 			(unlocked yes)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f1eda55f-7ab0-4018-a5e7-e3c016e58e76")
 			(effects
 				(font
@@ -14574,9 +14525,10 @@
 		(at 191.675 63.6 -90)
 		(descr "JST PH series connector, S2B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST PH horizontal")
-		(property "Reference" "+BATT-"
+		(property "Reference" "J301"
 			(at 1.1 -2.025 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "e205d1bc-46e0-43bf-b4c8-d9c2257105f3")
 			(effects
 				(font
@@ -15511,6 +15463,125 @@
 		(layer "Edge.Cuts")
 		(uuid "fa67ae03-9a21-4562-8aec-127b05dc6272")
 	)
+	(gr_text "PWR_SW"
+		(at 193.9 58.9 0)
+		(layer "F.SilkS")
+		(uuid "08b16386-d0a9-4d12-aa02-997697af86c6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "FSR10"
+		(at 188.8 72 90)
+		(layer "F.SilkS")
+		(uuid "0ddf4ee6-406d-4281-9ff3-8779b230ee0d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "CHG_LED"
+		(at 217.1 60.6 0)
+		(layer "F.SilkS")
+		(uuid "11ff7381-4f4c-4bb6-a9af-6392a391692c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "FSR5"
+		(at 188.8 96.3 90)
+		(layer "F.SilkS")
+		(uuid "1e9c36ac-8aad-495e-9e10-89d85d036cef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "FSR9"
+		(at 197.4 92.6 90)
+		(layer "F.SilkS")
+		(uuid "274bf80d-4663-45c2-8569-97628813a71d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "LDO"
+		(at 198.5 73.5 0)
+		(layer "F.SilkS")
+		(uuid "27dc9808-5f73-483e-a633-e1d77d824910")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "FSR1"
+		(at 188.8 80.2 90)
+		(layer "F.SilkS")
+		(uuid "2aa4bfea-524c-4126-9842-3e4afd8abb97")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "MUX"
+		(at 212.8 81.9 0)
+		(layer "F.SilkS")
+		(uuid "2dd80cd8-5378-477a-9cf4-69e90a98d95b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "FSR7"
+		(at 197.2 83.8 90)
+		(layer "F.SilkS")
+		(uuid "36bdc7b9-88f2-491a-9977-184e96846b71")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "-"
+		(at 193.6 62.5 90)
+		(layer "F.SilkS")
+		(uuid "376220bc-c47b-4494-b935-3781b4e53e4b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
 	(gr_text "-"
 		(at 200.8 60.1 0)
 		(layer "F.SilkS")
@@ -15520,6 +15591,18 @@
 				(size 1 1)
 				(thickness 0.15)
 			)
+		)
+	)
+	(gr_text "FSR6"
+		(at 197.2 79.8 90)
+		(layer "F.SilkS")
+		(uuid "4a0c0409-d91d-476d-b674-02647bb3d465")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
 		)
 	)
 	(gr_text "*"
@@ -15566,6 +15649,17 @@
 			)
 		)
 	)
+	(gr_text "+"
+		(at 193.7 66.8 0)
+		(layer "F.SilkS")
+		(uuid "6ec548c3-35a4-4dc8-b5dd-69a2c205a0c8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
 	(gr_text "-"
 		(at 214 62.6 0)
 		(layer "F.SilkS")
@@ -15575,6 +15669,30 @@
 				(size 1 1)
 				(thickness 0.15)
 			)
+		)
+	)
+	(gr_text "BATT"
+		(at 194.3 66.4 90)
+		(layer "F.SilkS")
+		(uuid "83db340a-1ea6-4a2e-9fdd-e198efcc7dbc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "FSR8"
+		(at 197.3 88.6 90)
+		(layer "F.SilkS")
+		(uuid "86734fae-da1e-4d20-95c2-4b702d7b58b2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
 		)
 	)
 	(gr_text "OUT"
@@ -15588,6 +15706,66 @@
 			)
 		)
 	)
+	(gr_text "LED"
+		(at 215 64.8 0)
+		(layer "F.SilkS")
+		(uuid "8c660ee3-4565-417c-84d5-9222280c26ca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "BMI IMU"
+		(at 209.5 92.4 0)
+		(layer "F.SilkS")
+		(uuid "a036f4ce-f0a6-4c5e-9427-c2c7d577181e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "MCP"
+		(at 201.7 69.7 0)
+		(layer "F.SilkS")
+		(uuid "aa90b28a-a26a-4945-bd4e-8c5d6c7cf6e5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "STM32\n"
+		(at 210 95.8 0)
+		(layer "F.SilkS")
+		(uuid "ad802af5-2d88-46e7-8e01-b6cda75cf1e9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "MAG_CHG"
+		(at 208.4 60.5 0)
+		(layer "F.SilkS")
+		(uuid "b9d0c1f1-ca75-4256-9698-6935c445f04e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "+"
 		(at 193.8 60.1 0)
 		(layer "F.SilkS")
@@ -15597,6 +15775,54 @@
 				(size 1 1)
 				(thickness 0.15)
 			)
+		)
+	)
+	(gr_text "FSR4"
+		(at 188.8 92.2 90)
+		(layer "F.SilkS")
+		(uuid "c6a3c910-e5f7-43f9-9c15-19829915c111")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "FSR11"
+		(at 188.8 76.5 90)
+		(layer "F.SilkS")
+		(uuid "cfd831b9-88ad-4381-98f2-87d343d730f4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "FSR3"
+		(at 188.9 88.2 90)
+		(layer "F.SilkS")
+		(uuid "d3fbfaa3-6d17-4a23-9b59-e99730b27894")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "FSR2"
+		(at 188.8 84.2 90)
+		(layer "F.SilkS")
+		(uuid "d3ff1678-12b2-4868-8e8d-46524f5f4749")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
 		)
 	)
 	(gr_text "-"
@@ -15619,6 +15845,18 @@
 				(size 1 1)
 				(thickness 0.15)
 			)
+		)
+	)
+	(gr_text "ST-LINK"
+		(at 202.9 85.3 0)
+		(layer "F.SilkS")
+		(uuid "eba8f8d5-56e6-472c-86c0-e9a0029a83f0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
 		)
 	)
 	(gr_text "-"
