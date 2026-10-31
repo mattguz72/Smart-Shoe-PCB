@@ -1154,24 +1154,22 @@
 		(uuid "3de87e27-ce55-4ba8-a789-cf8c581f3918")
 	)
 	(no_connect
-		(at 143.51 95.25)
-		(uuid "67ea869b-de68-40ff-aaab-8a232d4a4453")
-	)
-	(no_connect
 		(at 157.48 135.89)
 		(uuid "714977a6-d841-43aa-bff8-8c4039e752f0")
-	)
-	(no_connect
-		(at 143.51 97.79)
-		(uuid "8af9391c-f02b-4d4b-8d88-553080c70d3f")
 	)
 	(no_connect
 		(at 157.48 130.81)
 		(uuid "b3dcb7aa-91ad-489d-a4f7-3249c65c6c78")
 	)
-	(no_connect
-		(at 143.51 92.71)
-		(uuid "c14d278b-5b77-439d-83e2-5507759f1115")
+	(wire
+		(pts
+			(xy 143.51 95.25) (xy 144.78 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1be02770-aa19-445e-9ae9-f851a69a1f31")
 	)
 	(wire
 		(pts
@@ -1185,6 +1183,16 @@
 	)
 	(wire
 		(pts
+			(xy 143.51 97.79) (xy 143.51 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34a24838-b027-443e-b985-25168aa63561")
+	)
+	(wire
+		(pts
 			(xy 130.81 92.71) (xy 109.22 92.71)
 		)
 		(stroke
@@ -1192,6 +1200,26 @@
 			(type default)
 		)
 		(uuid "3d933dbb-8934-4771-bf80-8d2abc6468dc")
+	)
+	(wire
+		(pts
+			(xy 146.05 92.71) (xy 146.05 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4033336e-0e7f-4f55-abd0-e58a2dcf07ec")
+	)
+	(wire
+		(pts
+			(xy 143.51 104.14) (xy 144.78 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47fd354c-4b80-4e56-a5ed-e69678504b14")
 	)
 	(wire
 		(pts
@@ -1212,6 +1240,26 @@
 			(type default)
 		)
 		(uuid "5106f3ab-2b1b-426e-8036-a2c32b6170c8")
+	)
+	(wire
+		(pts
+			(xy 146.05 96.52) (xy 154.94 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64a9405a-3a13-456d-86bd-4f612055bcbe")
+	)
+	(wire
+		(pts
+			(xy 144.78 101.6) (xy 154.94 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "862067d4-779c-471a-b128-0380fcf63a82")
 	)
 	(wire
 		(pts
@@ -1252,6 +1300,26 @@
 			(type default)
 		)
 		(uuid "9555c74e-2b9f-4d01-b1c1-9400d0b8e226")
+	)
+	(wire
+		(pts
+			(xy 143.51 92.71) (xy 146.05 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97467bf0-4125-4bfe-ad67-f78a59f5215a")
+	)
+	(wire
+		(pts
+			(xy 144.78 95.25) (xy 144.78 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d762ad1-49dd-4411-96a5-bc2e2cce22cc")
 	)
 	(wire
 		(pts
@@ -1332,6 +1400,50 @@
 			(justify left bottom)
 		)
 		(uuid "dfc2daeb-6c51-4e5b-8a1c-9383a1e9805d")
+	)
+	(global_label "UART_RX"
+		(shape bidirectional)
+		(at 154.94 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1bddde7b-483e-425c-92af-ffc4414f1c85")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.1403 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "UART_TX"
+		(shape bidirectional)
+		(at 154.94 101.6 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "60bf6db0-a716-4014-aeb6-3397bc18ef81")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 166.8379 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
 	)
 	(global_label "LDO_3V_OUT"
 		(shape input)
@@ -1418,6 +1530,71 @@
 				)
 				(justify right)
 				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 144.78 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2ab6e705-be0d-42bf-b0e3-3687ed02057c")
+		(property "Reference" "#PWR0604"
+			(at 144.78 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 148.082 106.426 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 144.78 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d42f42f6-e7c4-49ca-8140-66f6f86c057a")
+		)
+		(instances
+			(project "pcb_v1.0"
+				(path "/65377acd-84f9-4260-a892-72998836e7c8/99f2ed72-4c5e-456e-b728-b733dd56d088"
+					(reference "#PWR0604")
+					(unit 1)
+				)
 			)
 		)
 	)
